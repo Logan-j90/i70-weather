@@ -1,12 +1,22 @@
 package com.i70weather.model;
 
-import com.i70weather.model.Forecast;
 import java.util.List;
-import java.util.ArrayList;
+
 
 public class LocationWeather {
-    private String locationName;
-    private double latitude;
-    private double longitude;
-    private List<Forecast> forecasts;
+    private final Place place; 
+    private final List<Forecast> forecasts;
+
+    public LocationWeather(Place place, List<Forecast> forecasts) {
+        this.forecasts = forecasts;
+        this.place = place;
+    }
+
+    public Place getPlace() {
+        return place;
+    }
+
+    public List<Forecast> getForecasts() {
+        return forecasts;
+    }
 }
