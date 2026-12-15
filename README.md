@@ -1,0 +1,1 @@
+This is a project I am currently working on because I was going skiing, and when looking for a forecast in advance it was really hard to find. This project is meant to aggregate data from multiple towns along I70 from Denver to Copper Mountain, so that a forecast is more easily viewable without having to go through each location individually.
